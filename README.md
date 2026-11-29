@@ -2,6 +2,8 @@
 
 Pulkit Soni
 
+**Live app:** https://festival-growth-center-ten.vercel.app
+
 A command center for growing the number of people who actually attend a college festival. Slides: `slides/Growth_Strategy.pdf`. Model: `model/model.xlsx` (live formulas) and `model/build_model.py`.
 
 ## 1. Answer in brief
