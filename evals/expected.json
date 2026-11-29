@@ -1,0 +1,368 @@
+{
+ "2025-02-15": {
+  "spend": 73475,
+  "leads": 1055,
+  "external_people": 1055,
+  "registered": 587,
+  "confirmed": 426,
+  "cancelled": 30,
+  "waitlisted": 16,
+  "visitors": 0,
+  "campaigns": {
+   "C01": {
+    "spend": 17200,
+    "leads": 228,
+    "registered": 144,
+    "confirmed": 118,
+    "visitors": 0
+   },
+   "C02": {
+    "spend": 24000,
+    "leads": 440,
+    "registered": 241,
+    "confirmed": 171,
+    "visitors": 0
+   },
+   "C03": {
+    "spend": 15250,
+    "leads": 87,
+    "registered": 35,
+    "confirmed": 19,
+    "visitors": 0
+   },
+   "C04": {
+    "spend": 7875,
+    "leads": 96,
+    "registered": 60,
+    "confirmed": 43,
+    "visitors": 0
+   },
+   "C05": {
+    "spend": 1950,
+    "leads": 37,
+    "registered": 10,
+    "confirmed": 3,
+    "visitors": 0
+   },
+   "C06": {
+    "spend": 5600,
+    "leads": 131,
+    "registered": 92,
+    "confirmed": 72,
+    "visitors": 0
+   },
+   "C07": {
+    "spend": 1600,
+    "leads": 36,
+    "registered": 5,
+    "confirmed": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-03-14": {
+  "spend": 189575,
+  "leads": 2329,
+  "external_people": 2329,
+  "registered": 1506,
+  "confirmed": 1255,
+  "cancelled": 106,
+  "waitlisted": 48,
+  "visitors": 0,
+  "campaigns": {
+   "C01": {
+    "spend": 30100,
+    "leads": 426,
+    "registered": 312,
+    "confirmed": 271,
+    "visitors": 0
+   },
+   "C02": {
+    "spend": 67200,
+    "leads": 785,
+    "registered": 541,
+    "confirmed": 447,
+    "visitors": 0
+   },
+   "C03": {
+    "spend": 42700,
+    "leads": 298,
+    "registered": 174,
+    "confirmed": 133,
+    "visitors": 0
+   },
+   "C04": {
+    "spend": 17325,
+    "leads": 247,
+    "registered": 127,
+    "confirmed": 96,
+    "visitors": 0
+   },
+   "C05": {
+    "spend": 13650,
+    "leads": 207,
+    "registered": 94,
+    "confirmed": 84,
+    "visitors": 0
+   },
+   "C06": {
+    "spend": 9800,
+    "leads": 215,
+    "registered": 166,
+    "confirmed": 145,
+    "visitors": 0
+   },
+   "C07": {
+    "spend": 8800,
+    "leads": 151,
+    "registered": 92,
+    "confirmed": 79,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-03-31": {
+  "spend": 248150,
+  "leads": 3320,
+  "external_people": 3320,
+  "registered": 2337,
+  "confirmed": 1962,
+  "cancelled": 154,
+  "waitlisted": 71,
+  "visitors": 0,
+  "campaigns": {
+   "C01": {
+    "spend": 38700,
+    "leads": 570,
+    "registered": 454,
+    "confirmed": 396,
+    "visitors": 0
+   },
+   "C02": {
+    "spend": 86400,
+    "leads": 932,
+    "registered": 636,
+    "confirmed": 528,
+    "visitors": 0
+   },
+   "C03": {
+    "spend": 54900,
+    "leads": 462,
+    "registered": 282,
+    "confirmed": 219,
+    "visitors": 0
+   },
+   "C04": {
+    "spend": 25200,
+    "leads": 465,
+    "registered": 329,
+    "confirmed": 281,
+    "visitors": 0
+   },
+   "C05": {
+    "spend": 17550,
+    "leads": 374,
+    "registered": 256,
+    "confirmed": 210,
+    "visitors": 0
+   },
+   "C06": {
+    "spend": 12600,
+    "leads": 275,
+    "registered": 217,
+    "confirmed": 186,
+    "visitors": 0
+   },
+   "C07": {
+    "spend": 12800,
+    "leads": 242,
+    "registered": 163,
+    "confirmed": 142,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-04-11": {
+  "spend": 276500,
+  "leads": 3500,
+  "external_people": 3500,
+  "registered": 2800,
+  "confirmed": 2500,
+  "cancelled": 183,
+  "waitlisted": 88,
+  "visitors": 0,
+  "campaigns": {
+   "C01": {
+    "spend": 42000,
+    "leads": 600,
+    "registered": 520,
+    "confirmed": 480,
+    "visitors": 0
+   },
+   "C02": {
+    "spend": 93000,
+    "leads": 960,
+    "registered": 680,
+    "confirmed": 580,
+    "visitors": 0
+   },
+   "C03": {
+    "spend": 61000,
+    "leads": 490,
+    "registered": 350,
+    "confirmed": 290,
+    "visitors": 0
+   },
+   "C04": {
+    "spend": 31000,
+    "leads": 500,
+    "registered": 450,
+    "confirmed": 420,
+    "visitors": 0
+   },
+   "C05": {
+    "spend": 19500,
+    "leads": 410,
+    "registered": 350,
+    "confirmed": 320,
+    "visitors": 0
+   },
+   "C06": {
+    "spend": 14000,
+    "leads": 290,
+    "registered": 250,
+    "confirmed": 225,
+    "visitors": 0
+   },
+   "C07": {
+    "spend": 16000,
+    "leads": 250,
+    "registered": 200,
+    "confirmed": 185,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-04-12": {
+  "spend": 276500,
+  "leads": 3500,
+  "external_people": 3580,
+  "registered": 2800,
+  "confirmed": 2500,
+  "cancelled": 183,
+  "waitlisted": 88,
+  "visitors": 1430,
+  "campaigns": {
+   "C01": {
+    "spend": 42000,
+    "leads": 600,
+    "registered": 520,
+    "confirmed": 480,
+    "visitors": 267
+   },
+   "C02": {
+    "spend": 93000,
+    "leads": 960,
+    "registered": 680,
+    "confirmed": 580,
+    "visitors": 240
+   },
+   "C03": {
+    "spend": 61000,
+    "leads": 490,
+    "registered": 350,
+    "confirmed": 290,
+    "visitors": 129
+   },
+   "C04": {
+    "spend": 31000,
+    "leads": 500,
+    "registered": 450,
+    "confirmed": 420,
+    "visitors": 266
+   },
+   "C05": {
+    "spend": 19500,
+    "leads": 410,
+    "registered": 350,
+    "confirmed": 320,
+    "visitors": 197
+   },
+   "C06": {
+    "spend": 14000,
+    "leads": 290,
+    "registered": 250,
+    "confirmed": 225,
+    "visitors": 136
+   },
+   "C07": {
+    "spend": 16000,
+    "leads": 250,
+    "registered": 200,
+    "confirmed": 185,
+    "visitors": 115
+   }
+  }
+ },
+ "2025-04-20": {
+  "spend": 274000,
+  "leads": 3500,
+  "external_people": 3625,
+  "registered": 2800,
+  "confirmed": 2500,
+  "cancelled": 183,
+  "waitlisted": 88,
+  "visitors": 2050,
+  "campaigns": {
+   "C01": {
+    "spend": 42000,
+    "leads": 600,
+    "registered": 520,
+    "confirmed": 480,
+    "visitors": 390
+   },
+   "C02": {
+    "spend": 93000,
+    "leads": 960,
+    "registered": 680,
+    "confirmed": 580,
+    "visitors": 340
+   },
+   "C03": {
+    "spend": 59000,
+    "leads": 490,
+    "registered": 350,
+    "confirmed": 290,
+    "visitors": 175
+   },
+   "C04": {
+    "spend": 31000,
+    "leads": 500,
+    "registered": 450,
+    "confirmed": 420,
+    "visitors": 385
+   },
+   "C05": {
+    "spend": 19000,
+    "leads": 410,
+    "registered": 350,
+    "confirmed": 320,
+    "visitors": 275
+   },
+   "C06": {
+    "spend": 14000,
+    "leads": 290,
+    "registered": 250,
+    "confirmed": 225,
+    "visitors": 195
+   },
+   "C07": {
+    "spend": 16000,
+    "leads": 250,
+    "registered": 200,
+    "confirmed": 185,
+    "visitors": 165
+   }
+  }
+ }
+}

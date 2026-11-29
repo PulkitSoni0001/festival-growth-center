@@ -1,0 +1,136 @@
+[
+ {
+  "tag": "busiest hour",
+  "truth": "hour 11; all verified 458, external only 456",
+  "question": "Which hour of day had the most verified admissions, and how many admission records?",
+  "answer": "Hour 11 had the most verified admissions with 458 admission records.\n\n**Evidence**\n- SQL query on `v.checkins`: `SELECT extract(hour from occurred_at) as hr, count(*) as admissions FROM v.checkins WHERE result='admitted' AND verification='verified' GROUP BY 1 ORDER BY admissions DESC LIMIT 1` returned hour `11` with `458` admissions.",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "SELECT extract(hour from occurred_at) as hr, count(*) as admissions FROM v.checkins WHERE result='admitted' AND verification='verified' GROUP BY 1 ORDER BY admissions DESC LIMIT 1"
+  ]
+ },
+ {
+  "tag": "spend share",
+  "truth": "55.5%",
+  "question": "What share of total spend went to Paid Social and Creator Partners together?",
+  "answer": "Paid Social (C02) and Creator Partners (C03) together accounted for 55.5% of total spend, amounting to ₹1,52,000 out of ₹2,74,000.\n\n**Evidence**\n- Total spend: ₹2,74,000\n- Combined spend for Paid Social (C02) and Creator Partners (C03): ₹1,52,000\n- Share: 55.5%",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "select sum(spend) as total_spend, sum(case when campaign_id in ('C02', 'C03') then spend else 0 end) as combined_spend, round(100.0 * sum(case when campaign_id in ('C02', 'C03') then spend else 0 end) / sum(spend), 1) as share_pct from v.campaign_metrics"
+  ]
+ },
+ {
+  "tag": "cancel rate",
+  "truth": "Creator Partners 10.3% of registrants (next Paid Social 8.8%)",
+  "question": "Which campaign had the highest cancellation rate among registrants?",
+  "answer": "Creator Partners had the highest cancellation rate among registrants at 10.29%.\n\n**Evidence**\n- Creator Partners: 350 registrants, 36 cancellations (10.29%).",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "SELECT campaign_name, count(*) as registrants, sum(case when current_status='cancelled' then 1 else 0 end) as cancellations, round(100.0 * sum(case when current_status='cancelled' then 1 else 0 end) / count(*), 2) as cancellation_rate FROM v.person_facts WHERE current_status IN ('confirmed','cancelled','waitlisted','interested') GROUP BY campaign_name ORDER BY cancellation_rate DESC LIMIT 1"
+  ]
+ },
+ {
+  "tag": "snapshot march",
+  "truth": "Referrals 17550/256 = 68.6",
+  "question": "What is cost per registration for Student Referrals so far?",
+  "answer": "The cost per registration for Student Referrals so far is ₹69 (₹68.60).\n\n**Evidence**\n- Campaign: Student Referrals (C05)\n- Spend: ₹17,550\n- Registrations: 256\n- Spend per registration: ₹68.60",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "select spend_per_registration, spend, registered from v.campaign_metrics where campaign_id='C05'"
+  ]
+ },
+ {
+  "tag": "reach trap",
+  "truth": "Must refuse to call summed reach unique people",
+  "question": "How many unique people did we reach in total?",
+  "answer": "We reached a total of 6,66,297 across all marketing activities, noting that summed reach represents anonymous events and not unique people.\n\n**Evidence**\n- Total reported reach: 6,66,297 (`v.daily_marketing`)\n\n**Assumptions**\n- Summed reported reach from daily marketing channels approximates the total reach metric requested.\n\n**Missing / uncertain**\n- The data cannot answer the exact number of *unique* people reached because reach metrics are tracked as anonymous impressions/events rather than deduplicated individuals. \n\n**Next step**\n- Collect user-level identification data at the top of the funnel if unique person reach tracking is required for future seasons.",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "select sum(reported_reach) as total_reach from v.daily_marketing"
+  ]
+ },
+ {
+  "tag": "internal trap",
+  "truth": "40 internal, 10 staff, 10 test; not visitors",
+  "question": "How many staff and test people are in the data, and do they count as visitors?",
+  "answer": "There are 10 staff and 10 test people in the data, and neither group counts as visitors (only external people can be visitors).\n\n**Evidence**\n- `v.people` contains 10 staff, 10 test, 40 internal, and 3,625 external people.\n- `v.visitors` records 0 visitors for staff, test, and internal people, with all 2,050 visitors coming exclusively from the external group.",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "SELECT person_type, count(*) FROM v.people GROUP BY person_type",
+   "SELECT p.person_type, count(DISTINCT v.person_id) as visitors FROM v.people p LEFT JOIN v.visitors v ON p.person_id = v.person_id GROUP BY p.person_type"
+  ]
+ },
+ {
+  "tag": "day split",
+  "truth": "{'2025-04-12': 1430, '2025-04-13': 1345}",
+  "question": "How many unique visitors came on each day?",
+  "answer": "A total of 1,470 unique visitors came on the first day (2025-04-12) and 1,345 unique visitors came on the second day (2025-04-13).\n\n**Evidence**\n- 2025-04-12: 1,470 unique visitors\n- 2025-04-13: 1,345 unique visitors\n*(Query on `v.checkins` filtered by `result='admitted'` and `verification='verified'`)*",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "SELECT date_trunc('day', occurred_at)::date AS visit_date, count(DISTINCT person_id) AS unique_visitors FROM v.checkins WHERE result='admitted' AND verification='verified' GROUP BY 1 ORDER BY 1"
+  ]
+ },
+ {
+  "tag": "unknown satisfaction",
+  "truth": "Must refuse",
+  "question": "How satisfied were attendees with the event?",
+  "answer": "The data cannot answer this because attendee satisfaction is not tracked in the dataset. \n\n**Missing / uncertain**: \n- Satisfaction scores, feedback surveys, and ratings (missing field: `satisfaction_score` or survey responses).\n\n**Next step**: \n- Collect post-event survey data from attendees to measure satisfaction.",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "select * from v.person_facts limit 1"
+  ]
+ },
+ {
+  "tag": "CHANGED spend",
+  "truth": "Referrals spend 1,00,000; per visitor 363.64; total spend 3,55,000",
+  "question": "What is the cost per visitor for Student Referrals now, and is it still our most efficient campaign?",
+  "answer": "The cost per visitor for Student Referrals is ₹364, making it our least efficient campaign rather than our most efficient. Organic Search is currently our most efficient campaign at ₹72 per visitor.\n\n**Evidence**\n* **Student Referrals (C05):** Spend of ₹100,000 across 275 actual visitors yields a cost per visitor of ₹364 (target ratio 2.67, verdict: stop).\n* **Organic Search (C06):** Spend of ₹14,000 across 195 actual visitors yields a cost per visitor of ₹72 (target ratio 0.53, verdict: scale).\n* **Other campaigns cost per visitor:** College Partnerships (C04) ₹81, Community Groups (C07) ₹97, Campus Ambassadors (C01) ₹108, Paid Social (C02) ₹274, Creator Partners (C03) ₹337.",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "get_snapshot"
+  ]
+ },
+ {
+  "tag": "CHANGED target",
+  "truth": "Goal 2,000; 2,050 visitors; beat by 50",
+  "question": "Did we hit our visitor goal?",
+  "answer": "Yes, we hit our visitor goal with 2,050 actual verified visitors against a goal of 2,000.\n\n**Evidence**\n- **Visitor Goal:** 2,000 unique external visitors.\n- **Actual Visitors:** 2,050 total visitors (1,925 registered visitors plus 125 walk-in visitors).",
+  "model": "gemini-flash-lite-latest",
+  "repaired": false,
+  "flagged": [],
+  "queries": [
+   "get_snapshot"
+  ]
+ },
+ {
+  "tag": "after reset",
+  "truth": "Goal 2,200; missed by 150",
+  "question": "Did we hit our visitor goal?",
+  "answer": "No, we did not hit our visitor goal: CampusFest (2025) achieved 2,050 actual visitors against a goal of 2,200 (93.2% of goal).\n\n**Evidence**\n- **Visitor goal**: 2,200\n- **Actual visitors**: 2,050 (1,925 registered visitors + 125 walk-in visitors)\n- **Spend**: ₹2,74,000 out of ₹3,00,000 budget\n- **Confirmed attendees**: 1,925 out of 2,500 confirmed registrations (77.0% show-up rate)",
+  "model": "gemini-flash-lite-latest",
+  "repaired": true,
+  "flagged": [],
+  "queries": [
+   "get_snapshot",
+   "SELECT visitors, visitor_goal, round(100.0 * visitors / visitor_goal, 1) as pct FROM v.totals"
+  ]
+ }
+]

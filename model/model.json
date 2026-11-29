@@ -1,0 +1,69 @@
+{
+ "base": {
+  "beta": 0.7,
+  "pop_cpv": 216,
+  "overlap": 0.1,
+  "recover": 0.1,
+  "channels": {
+   "College Block Passes": 1706,
+   "Squad Unlock Referrals": 1275,
+   "Campus Ambassadors": 1122,
+   "Community Groups": 464,
+   "Organic Search": 475,
+   "Creators Pay-per-Check-in": 156,
+   "Paid Retargeting": 220,
+   "Campus Pop-ups": 741
+  },
+  "gross": 6159,
+  "overlap_lost": 616,
+  "noshow": 1063,
+  "commitment": 106,
+  "walkins": 367,
+  "total": 6016,
+  "cpv": 199,
+  "person_days": 8143,
+  "showup_pre": 0.839,
+  "confirmed": 6605
+ },
+ "stretch": {
+  "beta": 0.85,
+  "pop_cpv": 135,
+  "overlap": 0.05,
+  "recover": 0.25,
+  "channels": {
+   "College Block Passes": 2347,
+   "Squad Unlock Referrals": 1771,
+   "Campus Ambassadors": 1407,
+   "Community Groups": 579,
+   "Organic Search": 575,
+   "Creators Pay-per-Check-in": 152,
+   "Paid Retargeting": 201,
+   "Campus Pop-ups": 1185
+  },
+  "gross": 8217,
+  "overlap_lost": 411,
+  "noshow": 1426,
+  "commitment": 357,
+  "walkins": 530,
+  "total": 8693,
+  "cpv": 138,
+  "person_days": 11767,
+  "showup_pre": 0.845,
+  "confirmed": 9233
+ },
+ "sensitivity_total_by_beta": {
+  "0.6": 5212,
+  "0.7": 6016,
+  "0.8": 6995,
+  "0.85": 7562,
+  "0.9": 8189,
+  "1.0": 9644
+ },
+ "capacity": {
+  "per_day_assumed": 10000,
+  "days": 2,
+  "person_days_per_visitor": 1.354,
+  "max_unique": 14774,
+  "plan_85pct": 12558
+ }
+}
