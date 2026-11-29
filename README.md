@@ -39,6 +39,8 @@ Traps handled: counting every checked-in person gives 2,150 instead of 2,050; th
 
 **Verdicts:** cost per visitor ÷ target. Scale ≤0.9×, change >1.25×, stop >2×, minimum 30 registrations; all editable.
 
+**Audience sizes (ASSUMED, pools overlap, not summed):** block passes 1,106 colleges × 40 seats; squads 7,400 registrants × 4 invites; ambassadors 150 × 100; pop-ups 40 desk-days × 500; communities 100 × 150; organic 2025 sessions 1,893 × 3.6 budget growth; creators 8 × 10,000; retargeting 9,250 − 7,400 leads. City base about 7.5 lakh students = Karnataka 29.9 lakh ([AISHE 2023-24, Deccan Herald](https://www.deccanherald.com/education/karnataka-continues-to-record-highest-college-density-in-india-past-5-years-aishe-report-4067791), from a search summary, page not opened) × Bengaluru share of colleges 1,106/4,430 (AISHE 2021-22), assuming equal college size and mixing survey years.
+
 ## 5. Prioritisation
 Score = net base visitors × confidence ÷ ₹ lakh. Block passes 472, squads 439, pop-ups 167, commitment 132, creators 98. Dependencies, overlap and rejects are on slide 2.
 
@@ -78,5 +80,5 @@ Claude Code (code, analysis, slides), Next.js, React, pg, PGlite, pandas, openpy
 - All 2027 performance is simulated; budget, capacity and dates are assumptions. β is not estimated from data.
 - First-touch attribution; no incrementality evidence. 2025 is one fictional season.
 - No login: anyone with the link can edit. Use Reset. Last write wins.
-- Free Gemini quota: this key showed 20 requests per day per model on larger Flash models, so the app uses Flash-Lite first and falls back through others, then shows a labelled calculation-only answer. A question takes 2 to 4 requests. A paid key removes this limit. The number check can flag a correct derived figure or miss a wrong one that coincides with another value.
+- Free Gemini quota, measured on this key: 500 requests a day on Flash-Lite and 20 a day on each larger Flash model, counted per model. A question usually takes 2 to 4 requests. The app tries several models, then shows a labelled calculation-only answer. The daily quota resets at midnight Pacific.
 - Supabase free projects can pause when idle; a daily health cron reduces that.
