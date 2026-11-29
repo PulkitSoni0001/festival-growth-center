@@ -62,11 +62,14 @@ For the hosted version, put `DATABASE_URL` (Supabase transaction pooler) and `GE
 ## 8. Testing
 - `python evals/expected.py && npm test`: 264 checks: 258 comparisons of the SQL layer with independent pandas at six dates, one view check, and 5 attempts to break the read-only role.
 - `node evals/smoke.mjs`: 18 checks that edits change analytics, reset restores, guards hold.
-- `node evals/copilot.mock.mjs`: copilot loop, confirm gate, number flagging with a scripted model.
+- `node evals/copilot.mock.mjs`: 20 checks of the copilot loop, confirm gate, number flagging, decision tools and AI-outage fallback with a scripted model.
 - `node evals/copilot.live.mjs <url>`: 30 live questions. First run 18/20, then 26/27, 27/30 and 30/30 after fixes. The set was tuned against, so 30/30 is **not** a clean accuracy estimate. Along the way we found two passing answers that were wrong (a capacity what-if, and a tenfold spend error the grader missed), tightened the graders and fixed the causes.
 - `node evals/copilot.fresh.mjs <url>`: 11 fresh questions, including data changed mid-run, hand-graded against pandas. First run: **9 right, 1 partial, 1 wrong** (`evals/fresh-results.json`). All three changed-data questions were right. The two defects were fixed afterwards. This is the fairest accuracy estimate we have, on a small sample.
 - Guards added from testing: a self-correction pass when a figure is in no query result; what-ifs answered by the simulator, not the model; campaign IDs supplied live; warnings on empty results.
-- All of the above ran against Supabase with `gemini-flash-lite-latest`.
+- `node evals/copilot.decide.mjs <url>`: 12 loosely phrased decision questions, read by hand. A user found that "should I spend 2 lakhs on a creator?" failed with an error. Causes: the number checker did not treat "2 lakhs" as 2,00,000, the step limit threw an error, and there was no tool for spend decisions. Fixes: unit handling, a forced final answer instead of an error, `evaluate_spend` and `plan_cut` calculated in code, and goal checks in code. After that round, none of the 12 errored; one slow reply (46 s) led to time limits on AI calls.
+- A final full rerun of the 30-question set was stopped when the free Gemini quota ran out: 16 of the 21 questions reached passed, 4 hit quota or timeout errors, and 1 missed the "simulated" label, now enforced in code. A complete rerun after the last changes has **not** been done.
+- If the AI is unavailable, the copilot answers from the same calculations, says so, and does not pretend to have understood the question.
+- Tests ran against Supabase with `gemini-flash-lite-latest`; some replies came from fallback models.
 
 ## 9. Tools
 Claude Code (code, analysis, slides), Next.js, React, pg, PGlite, pandas, openpyxl, headless Chrome for the PDF. No template or external UI kit reused. Hosting plans: Vercel and Supabase free tiers, Gemini free tier.
@@ -75,5 +78,5 @@ Claude Code (code, analysis, slides), Next.js, React, pg, PGlite, pandas, openpy
 - All 2027 performance is simulated; budget, capacity and dates are assumptions. β is not estimated from data.
 - First-touch attribution; no incrementality evidence. 2025 is one fictional season.
 - No login: anyone with the link can edit. Use Reset. Last write wins.
-- Free Gemini quota: this key showed 20 requests per day per model on larger Flash models, so the app uses Flash-Lite first and falls back through others, then says it is out of quota. A question takes 2 to 4 requests. A paid key removes this limit. The number check can flag a correct derived figure or miss a wrong one that coincides with another value.
+- Free Gemini quota: this key showed 20 requests per day per model on larger Flash models, so the app uses Flash-Lite first and falls back through others, then shows a labelled calculation-only answer. A question takes 2 to 4 requests. A paid key removes this limit. The number check can flag a correct derived figure or miss a wrong one that coincides with another value.
 - Supabase free projects can pause when idle; a daily health cron reduces that.

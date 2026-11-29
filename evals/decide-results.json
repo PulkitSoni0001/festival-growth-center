@@ -1,0 +1,127 @@
+[
+ {
+  "season": "2027",
+  "question": "I want to get a promotional shout-out from a very big creator around the student space, and I need to spend 2 lakhs of the budget on it. Should I do it or not?",
+  "seconds": 6.8,
+  "answer": "No, not on this evidence: nothing in the data covers \"creator\". \n\n**Evidence**\n- Recommendation: NOT SUPPORTED: there is no history for this tactic, so its return cannot be estimated. For comparison, College Block Passes is modelled at 379 rupees per extra visitor for the same amount.\n- Budget fit: Does not fit the uncommitted budget of 160,000; 40,000 would have to be cut from other campaigns.\n- Better alternative: College Block Passes (N01) is modelled to bring 528 extra visitors for ₹2,00,000.\n- Extrapolation warning: Within its current plan size for the better alternative.\n\n**Assumptions**\n- Modelled with diminishing returns beta 0.7 and each campaign's current efficiency; associations, not proven lift.\n\n**Missing / uncertain**\n- A specific new partner, creator or tactic has no history here. The closest campaign is used as a stand-in; its audience, price and conversion are not in the data.\n\n**Next step**\n- Run a capped test with a strict stop rule if you proceed, or reallocate the funds to an existing scaling campaign like Organic Search (N06).",
+  "tools": [
+   "evaluate_spend"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Should I invest 2 lakhs in marketing?",
+  "seconds": 6.2,
+  "answer": "Yes, but only in stages with a stop rule, in College Block Passes; not as one payment.\n\n**Evidence**\n- **Budget fit**: Does not fit the uncommitted budget of ₹1,60,000; ₹40,000 would have to be cut from other campaigns.\n- **Best option**: College Block Passes (N01), returning a modelled 528 extra visitors at ₹379 per extra visitor (limit for extra spend is ₹286).\n- **Alternatives**: Organic Search (N06) or Community Groups (N05), though both involve large extrapolations (4x and 2.9x current plans).\n\n**Assumptions**\n- Modelled with diminishing returns beta 0.7 and each campaign's current efficiency; associations, not proven lift.\n\n**Missing / uncertain**\n- A specific new partner, creator or tactic has no history here. The closest campaign is used as a stand-in; its audience, price and conversion are not in the data.\n\n**Next step**\n- Run a capped test with a stop rule: allocate available uncommitted funds to College Block Passes first and monitor marginal visitor cost before expanding further.",
+  "tools": [
+   "evaluate_spend"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "hi",
+  "seconds": 6,
+  "answer": "Hello! I'm your Growth Analyst for the **2027 Bengaluru festival command center** (simulated plan). Today is January 10, 2027, with 34 days remaining until the event. \n\nOur current visitor forecast is **3,695** (range: 3,083 to 4,357), which falls short of our 6,000 visitor goal. The top current bottleneck is **Squad Unlock Referrals** (lead-to-registration rate of 64.4% vs 85.4% benchmark).\n\nHow can I help you analyze campaigns, simulate budgets, or review performance today?",
+  "tools": [
+   "get_snapshot"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "We got 50k extra from a sponsor, where should it go?",
+  "seconds": 5.8,
+  "answer": "Yes: put it into Organic Search (N06). It yields 167 modelled extra visitors at ₹299 per extra visitor.\n\n**Evidence**\n- **Better alternative / best option**: Organic Search (N06) is the most efficient choice, with a current cost per visitor of ₹141.6 and a current plan of ₹50,000 (verdict: scale).\n- **Other options**: Community Groups (N05) yields 142 extra visitors at ₹352; College Block Passes (N01) yields 141 extra visitors at ₹355.\n- **Budget fit**: Adds to the plan; total budget rises from ₹10,40,000 to ₹10,90,000.\n- **Break-even & limits**: The visitor target cost is ₹200 (limit for extra spend is ₹286). \n\n**Assumptions**\n- Modelled with diminishing returns beta 0.7 and each campaign's current efficiency; associations, not proven lift.\n\n**Missing / uncertain**\n- A specific new partner, creator or tactic has no history here. The closest campaign is used as a stand-in; its audience, price and conversion are not in the data.\n\n**Next step**\n- Propose moving the ₹50,000 into Organic Search or run a capped test with a stop rule.",
+  "tools": [
+   "evaluate_spend"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Should we hire a celebrity for 10 lakh?",
+  "seconds": 6.1,
+  "answer": "No, not on this evidence: nothing in the data covers \"celebrity\". \n\n**Evidence**\n- **Recommendation**: NOT SUPPORTED: there is no history for this tactic, so its return cannot be estimated. For comparison, College Block Passes is modelled at ₹4,60 per extra visitor for the same amount.\n- **Budget fit**: Does not fit the uncommitted budget of ₹1,60,000; ₹8,40,000 would have to be cut from other campaigns.\n- **Better option**: College Block Passes (N01).\n- **Extrapolation warning**: Large: 3.8 times its current plan; do not rely on this estimate.\n\n**Assumptions**\n- Modelled with diminishing returns beta 0.7 and each campaign's current efficiency; associations, not proven lift.\n\n**Missing / uncertain**\n- A specific new partner, creator or tactic has no history here. The closest campaign is used as a stand-in; its audience, price and conversion are not in the data.\n\n**Next step**\n- Run a capped test with a strict stop rule if pursuing unmeasured tactics.",
+  "tools": [
+   "evaluate_spend"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Is it worth putting 1 lakh more into college block passes?",
+  "seconds": 17,
+  "answer": "Yes, but only in stages with a stop rule, in College Block Passes; not as one payment.\n\n**Evidence**\n*   **Verdict:** The modelled cost per extra visitor for College Block Passes is ₹363, which is 1.27 times the ₹286 limit for extra spend.\n*   **Budget:** The ₹1,00,000 fits within the ₹1,60,000 currently uncommitted budget.\n*   **Performance:** The campaign is currently rated \"hold\" with a cost per visitor of ₹190.7.\n*   **Alternatives:** Organic Search (N06) and Community Groups (N05) are currently rated \"scale\" and may offer better efficiency for additional investment.\n\n**Assumptions**\n*   Modelled with diminishing returns beta 0.7 and each campaign's current efficiency; associations, not proven lift.\n\n**Missing / uncertain**\n*   A specific new partner, creator or tactic has no history here. The closest campaign is used as a stand-in; its audience, price and conversion are not in the data.\n\n**Next step**\n*   Test with a capped amount and stop if the cost per visitor exceeds ₹363. If you would like to proceed with a test, I can propose a budget move.",
+  "tools": [
+   "evaluate_spend",
+   "run_sql"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Our budget got cut by 3 lakh. What do we cut first?",
+  "seconds": 11.2,
+  "answer": "Cut in this order: Uncommitted reserve ₹1,60,000, then Creators Pay-per-Check-in ₹14,000, then Paid Retargeting ₹12,000, then Campus Pop-ups ₹1,02,000, and finally Campus Ambassadors ₹12,000. This brings the budget from ₹12,00,000 down to ₹9,00,000 for the simulated Bengaluru plan (2027).\n\n**Evidence**\n- Uncommitted reserve: ₹1,60,000 (not assigned to any campaign).\n- Creators Pay-per-Check-in (N07): ₹14,000 unspent; verdict: stop (expected ₹591 per visitor, 2.95× target).\n- Paid Retargeting (N08): ₹12,000 unspent; verdict: stop (expected ₹536 per visitor, 2.68× target).\n- Campus Pop-ups (N04): ₹1,02,000 unspent; verdict: stop (expected ₹507 per visitor, 2.53× target).\n- Campus Ambassadors (N03): ₹12,000 cut from ₹92,000 unspent; verdict: change (expected ₹271 per visitor, 1.36× target).\n- Protected campaigns: College Block Passes, Squad Unlock Referrals, Community Groups, Organic Search.",
+  "tools": [
+   "plan_cut",
+   "run_sql"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "What would you do this week if you were me?",
+  "seconds": 46.5,
+  "answer": "This week, I would focus on reallocating budget from underperforming campaigns to those with the highest efficiency to close the 2,305-visitor gap toward your 6,000-visitor goal.\n\n**Evidence**\n*   **Stop:** Immediately halt spend on **Campus Pop-ups (N04)**, **Creators Pay-per-Check-in (N07)**, and **Paid Retargeting (N08)**. These are currently costing between ₹507 and ₹591 per visitor, significantly exceeding your ₹200 target.\n*   **Scale:** Shift available funds to **Organic Search (N06)** and **Community Groups (N05)**, which are your most efficient channels (₹142 and ₹170 per visitor, respectively).\n*   **Fix Bottlenecks:** Address the lead-to-registration drop-off in **Squad Unlock Referrals (N02)**, which is your biggest bottleneck (64.4% vs. 85.4% benchmark) and currently puts 96 potential visitors at stake.\n\n**Assumptions**\n*   The 2025 performance benchmarks remain valid for the 2027 Bengaluru plan.\n*   The current registration pace will continue linearly for the remaining 34 days.\n\n**Missing / uncertain**\n*   The actual impact of the **Commitment Engine (N09)** on show-up rates is unknown, as it has acquired no confirmed attendees yet.\n*   The data cannot answer why specific campaigns are underperforming at the lead-to-registration stage; qualitative feedback from those who started but did not finish registration is needed.",
+  "tools": [
+   "get_snapshot"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Can we reach 8700 visitors?",
+  "seconds": 6.9,
+  "answer": "We cannot reach 8700 visitors at the current pace; our forecast is 3695 (range 3083 to 4357), which leaves a gap of 5005 visitors.\n\n**Evidence**\n*   **Goal Check:** The stretch goal of 8700 is not supported by current trends.\n*   **Forecast:** Based on the last 14 days of registration pace and 2025 show-up benchmarks, we are projected to fall significantly short of the 6000 visitor goal as well.\n*   **Bottlenecks:** The biggest performance issues are in lead-to-registration conversion, specifically in *Squad Unlock Referrals* (0.644 vs 0.854 benchmark) and *College Block Passes* (0.852 vs 0.900 benchmark).\n\n**Next step**\n*   To bridge this gap, we would need to significantly improve conversion rates across all channels and likely increase the marketing budget or introduce new high-performing acquisition tactics. You may want to review the *top_bottlenecks* and consider reallocating the ₹1,60,000 uncommitted budget to higher-performing campaigns.",
+  "tools": [
+   "get_snapshot"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2027",
+  "question": "Who on my team is behind?",
+  "seconds": 11.5,
+  "answer": "Nisha Rao and Arjun Verma are currently behind on their tasks, as both have items that were due before today (January 10, 2027).\n\n**Evidence**\n*   **Nisha Rao:** Has a high-priority task (\"Freeze creator spend until check-in terms are signed\") that was due on 2027-01-08 and is still in progress.\n*   **Arjun Verma:** Has a medium-priority task (\"Audit retargeting audience quality\") that was due on 2027-01-09 and is still marked as todo.\n\n**Next step**\n*   You may want to check in with Nisha and Arjun to see if they need support or if there are blockers preventing these tasks from being completed.",
+  "tools": [
+   "run_sql",
+   "run_sql"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2025",
+  "question": "Should we have spent more on Instagram ads?",
+  "seconds": 12.1,
+  "answer": "Not on this evidence: Paid Social cost ₹273.5 per visitor, with 58.6% of confirmed people showing up. Whether extra spend would have added visitors is unknown.\n\n**Evidence**\n- Paid Social (C02) visitor cost: ₹273.5.\n- Overall show-up rate: 77%.\n- Paid Social show-up rate: 58.6%.\n\n**Assumptions**\n- First-touch attribution reflects historical performance.\n\n**Missing / uncertain**\n- No experiment was run to test marginal return on increased ad spend.\n\n**Next step**\n- Run a capped test on lower-cost channels like Student Referrals (₹69.1 per visitor) or Organic Search (₹71.8 per visitor) with a strict stop rule.",
+  "tools": [
+   "evaluate_spend",
+   "evaluate_spend",
+   "run_sql"
+  ],
+  "flagged": []
+ },
+ {
+  "season": "2025",
+  "question": "What went wrong in 2025?",
+  "seconds": 7.1,
+  "answer": "The 2025 season missed its visitor goal of 2,200, achieving 2,050 verified visitors. The primary issue was a significant drop in show-up rates for Paid Social and Creator Partners, which fell well below the portfolio average of 77%.\n\n**Evidence**\n*   **Visitor Goal:** Missed by 150 visitors.\n*   **Bottlenecks:**\n    *   **Paid Social (C02):** Show-up rate of 58.6% (vs. 77% average), putting 107 visitors at stake.\n    *   **Creator Partners (C03):** Show-up rate of 60.3% (vs. 77% average), putting 48 visitors at stake.\n*   **Efficiency:** Both C02 and C03 were flagged for \"stop\" status due to high costs per visitor (₹274 and ₹337 respectively, compared to the ₹136 target).\n\n**Missing / uncertain**\n*   The data cannot explain *why* these specific segments had lower show-up rates (e.g., demographic differences, messaging, or external factors).\n\n**Next step**\n*   Review the specific nurture email engagement and registration timing for these two campaigns to see if they attracted a different type of attendee compared to the high-performing channels like Student Referrals (85.9% show-up) or College Partnerships (91.7% show-up).",
+  "tools": [
+   "get_snapshot"
+  ],
+  "flagged": []
+ }
+]
